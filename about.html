@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>个人介绍 | 我的大学生活与专业成长</title>
+  <meta name="description" content="昆明理工大学电子信息工程专业本科生的学习经历与下一步学习计划。">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <p class="site-title"><a href="index.html">我的大学生活与专业成长</a></p>
+      <p class="site-tagline">昆明理工大学 · 电子信息工程 · 2025 级</p>
+    </div>
+    <nav class="site-nav" aria-label="主导航">
+      <ul>
+        <li><a href="index.html">首页</a></li>
+        <li><a href="about.html" class="active" aria-current="page">个人介绍</a></li>
+        <li><a href="projects.html">项目作品</a></li>
+        <li><a href="contact.html">联系方式</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section>
+      <h1>个人介绍</h1>
+      <p class="lead">
+        我是昆明理工大学信息工程与自动化学院电子信息工程专业 2025 级的学生，现在读大二。
+        2025 年入学时被录取的是农业工程，入学后申请转专业，同一年转到电子信息工程，从大一开始学电路与编程。
+        下面几段经历按时间排列，写的是我实际做过的事、遇到的问题和得到的收获。
+      </p>
+    </section>
+
+    <!-- ================= 学习经历时间线 ================= -->
+    <section>
+      <h2>学习经历</h2>
+      <ol class="timeline">
+
+        <!-- 【请核对】时间节点和细节按你实际情况修改 -->
+        <li>
+          <span class="when">2025 年 · 入学与转专业</span>
+          <h3>从农业工程转到电子信息工程</h3>
+          <p>
+            2025 年入学时我录取的是农业工程，开学后申请了转专业，同一年转到电子信息工程，
+            从大一开始按电子信息工程的培养方案学课程。
+          </p>
+          <p>
+            这段经历给我的收获很直接：想清楚自己要学什么，越早动手越好，拖着不决定成本更高。
+            转过来以后，第一学期就被 C 语言和电路分析两门课按在桌前，才发现编程和电路都得靠动手练，
+            光听课没用。
+          </p>
+        </li>
+
+        <li>
+          <span class="when">2026 年秋季学期 · Python 程序设计</span>
+          <h3>从"看懂代码"到"写出能跑的程序"</h3>
+          <p>
+            这门课开始时，我能跟上老师讲的语法，但自己写就卡住——循环的边界条件要试好几遍才对。
+            课程实验里我做完了分支循环、函数封装、组合数据类型三类练习：
+            用分支判断成绩等级，把重复的输入输出拆成函数，用字典统计一段文本的词频，
+            最后用词云把结果画出来。
+          </p>
+          <p>
+            收获是明白了一件事：程序能不能跑，取决于有没有想清楚"输入是什么、异常输入怎么处理"。
+            比如成绩判断要先处理输入不是数字的情况，词频统计要先确认文件路径对不对。
+            这些小检查写进代码以后，调试时间明显短了。
+          </p>
+        </li>
+
+        <li>
+          <span class="when">2026 年秋季学期 · 数据结构与专业实验</span>
+          <h3>把算法从纸面搬到窗口里</h3>
+          <p>
+            数据结构课程的大作业要求把查找和排序放在同一个窗口里演示。
+            我用 C# WinForms 做了《查找与排序测试窗口》：输入一串整数，点按钮就能看到 11 种排序各自的每一趟结果，
+            还能对比折半查找和二叉排序树查找。界面和算法写成两个文件，
+            界面只负责读输入、调函数、显示结果，算法放在单独的类里。
+          </p>
+          <p>
+            同期在做模拟电子技术实验，用 Multisim 搭运放和滤波电路，
+            把理论计算值、仿真波形和实物测量值放在一起对照。
+            两类事情其实是同一种训练：先算清楚预期，再去验证实际偏了多少，然后找原因。
+          </p>
+        </li>
+
+        <li>
+          <span class="when">2026 年冬季 · 正在推进</span>
+          <h3>把作品放到公开网址上</h3>
+          <p>
+            这个网站是我第一次完整走一遍"写代码 → 上传 → 公开访问"的流程：
+            用 GitHub 的提交记录保存每次修改，用 GitHub Pages 发布成公开网址。
+            接下来我打算把排序窗口的逐趟过程做成动画，并继续完善在做的科技发明项目。
+          </p>
+        </li>
+
+      </ol>
+    </section>
+
+    <!-- ================= 已修主要课程 ================= -->
+    <section>
+      <h2>已修主要课程</h2>
+      <div class="card-grid">
+        <div class="card">
+          <span class="card-kicker">编程基础</span>
+          <h3>C 语言程序设计</h3>
+          <p>指针、结构体、文件读写，用数组和链表存数据，练习把功能拆成函数。</p>
+        </div>
+        <div class="card">
+          <span class="card-kicker">专业基础</span>
+          <h3>电路分析</h3>
+          <p>基尔霍夫定律、节点电压法、相量法，用实验箱测电阻分压和 RC 电路响应。</p>
+        </div>
+        <div class="card">
+          <span class="card-kicker">专业基础</span>
+          <h3>模拟电子技术</h3>
+          <p>二极管、三极管放大电路、运放与滤波器，用 Multisim 仿真并和实测值对照。</p>
+        </div>
+      </div>
+      <p class="meta">此外还修了数据结构、Python 程序设计、大学物理实验等课程，作品见「项目作品」页。</p>
+    </section>
+
+    <!-- ================= 下一步计划 ================= -->
+    <section>
+      <h2>下一步学习计划</h2>
+      <div class="panel">
+        <ul>
+          <li><strong>把工具用熟：</strong>每次改动都留一条提交记录，学会看懂提交历史，能回退到任意一版。</li>
+          <li><strong>把作品做深：</strong>给排序演示窗口加上逐步动画和耗时对比，让它从"能看结果"变成"能讲清过程"。</li>
+          <li><strong>把专业接上：</strong>继续推进在做的科技发明项目，把算法判据和硬件电路都做出来验证。</li>
+          <li><strong>把表达练好：</strong>每次实验都留一份能复现的记录，包括参数、截图和结论。</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <div class="actions">
+        <a class="btn btn-primary" href="projects.html">查看项目作品</a>
+        <a class="btn btn-ghost" href="contact.html">联系方式</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <p>© 2026 周永倩 · 昆明理工大学电子信息工程专业</p>
+      <p>本站为《Python 程序设计》期末大作业作品，页面使用 HTML 与 CSS 手工编写。</p>
+    </div>
+  </footer>
+
+</body>
+</html>

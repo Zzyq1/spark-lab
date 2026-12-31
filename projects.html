@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>项目作品 | 我的大学生活与专业成长</title>
+  <meta name="description" content="代表作《查找与排序测试窗口》：C# WinForms 实现 11 种排序与 2 种查找，逐趟显示过程。">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="inner">
+      <p class="site-title"><a href="index.html">我的大学生活与专业成长</a></p>
+      <p class="site-tagline">昆明理工大学 · 电子信息工程 · 2025 级</p>
+    </div>
+    <nav class="site-nav" aria-label="主导航">
+      <ul>
+        <li><a href="index.html">首页</a></li>
+        <li><a href="about.html">个人介绍</a></li>
+        <li><a href="projects.html" class="active" aria-current="page">项目作品</a></li>
+        <li><a href="contact.html">联系方式</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <section>
+      <h1>项目作品</h1>
+      <p class="lead">
+        代表作是数据结构课程的实验作业《查找与排序测试窗口》。
+        它把 11 种排序算法和 2 种查找算法放进同一个窗口，
+        输入一串整数后，能直接看到每种算法每一趟的变化，用来对比不同算法的执行过程。
+      </p>
+    </section>
+
+    <!-- ================= 一、作品截图 ================= -->
+    <section>
+      <h2>运行界面</h2>
+      <figure>
+        <!-- 【必须替换】用自己电脑运行程序后的真实截图存为 assets/sort-window.png -->
+        <img src="assets/sort-window.png"
+             alt="查找与排序测试窗口运行界面，上方为数据输入框，中部为输出框显示排序过程，下方为 11 个排序按钮"
+             onerror="this.onerror=null;this.src='assets/placeholder.svg';">
+        <figcaption>图 1　《查找与排序测试窗口》运行界面。输入序列后点击底部按钮，输出框显示排序前、排序过程和排序结果。</figcaption>
+      </figure>
+    </section>
+
+    <!-- ================= 二、作品四要素 ================= -->
+    <section>
+      <h2>作品信息</h2>
+      <table class="responsive">
+        <tbody>
+          <tr>
+            <th scope="row">作品名称与类型</th>
+            <td>查找与排序测试窗口（数据结构课程实验作业，桌面窗口程序）</td>
+          </tr>
+          <tr>
+            <th scope="row">任务与目标</th>
+            <td>
+              数据结构课程要求把查找和排序放在同一个窗口里演示。
+              目标是：输入任意一串整数后，能在一处对比 11 种排序算法的每一趟结果，
+              并能验证折半查找和二叉排序树查找的查找路径，方便复习和课堂演示。
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">完成方法</th>
+            <td>
+              界面与算法分成两个文件：<code>Form1.cs</code> 负责输入、按钮和显示，
+              <code>SortClass.cs</code> 负责 11 种排序与 2 种查找的实现。
+              输入框读取字符串后，"创建"按钮把它解析成整数数组；
+              每种排序在函数里复制一份原始数据，边执行边用 <code>StringBuilder</code>
+              记录每一趟的数组状态，最后统一拼成"排序前 / 排序过程 / 排序结果"三段输出。
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">本人贡献</th>
+            <td>
+              独立完成：窗口布局与控件摆放、输入解析与异常提示、11 种排序算法、
+              2 种查找算法、测试用例设计与结果核对。本作品为个人独立完成，无团队分工。
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">实际成果</th>
+            <td>
+              程序可在本机运行，能对任意整数序列输出各算法的逐趟过程。
+              以序列 <code>49 38 65 97 76 13 27 49</code> 为例，冒泡排序第 1 轮结束即把最大值 97 移到末尾，
+              第 6 轮没有发生交换，程序据此判断序列已有序并提前结束。
+            </td>
+          </tr>
+          <tr>
+            <th scope="row">成果证据</th>
+            <td>图 1 为程序运行界面截图；下方给出冒泡排序的真实运行输出与对应源码片段。</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ================= 三、真实运行输出 ================= -->
+    <section>
+      <h2>一次真实运行的结果</h2>
+      <p>
+        输入的原始序列：<code>49 38 65 97 76 13 27 49</code>（窗口默认示例数据）。
+        点击"冒泡排序"按钮后，输出框显示如下内容：
+      </p>
+<pre><code>4. 冒泡排序-改进
+排序前：49 38 65 97 76 13 27 49
+-------- 排序过程 --------
+第1轮冒泡后：38 49 65 76 13 27 49 97
+第2轮冒泡后：38 49 65 13 27 49 76 97
+第3轮冒泡后：38 49 13 27 49 65 76 97
+第4轮冒泡后：38 13 27 49 49 65 76 97
+第5轮冒泡后：13 27 38 49 49 65 76 97
+第6轮冒泡后：13 27 38 49 49 65 76 97
+本轮没有发生交换，说明已经有序，提前结束。
+-------- 排序结果 --------
+排序后：13 27 38 49 49 65 76 97</code></pre>
+      <p class="meta">
+        可以看到，第 1 轮把最大的 97 送到末尾，第 2 轮把 76 归位，每一轮确定一个元素的位置；
+        第 6 轮没有发生任何交换，说明剩下的部分已经有序，程序提前结束，不必再跑完固定的轮数。
+      </p>
+    </section>
+
+    <!-- ================= 四、核心代码 ================= -->
+    <section>
+      <h2>核心代码</h2>
+      <p>
+        下面这段取自 <code>SortClass.cs</code>，是记录逐趟过程的关键：
+        每完成一轮就调用 <code>Step</code> 把当前数组写进日志，
+        一旦某一轮没有交换就中断循环。
+      </p>
+<pre><code>// 4. 冒泡排序-改进：相邻元素两两比较，大的往后冒；某一轮没交换就提前结束
+public string BubbleSort()
+{
+    int[] a = (int[])original.Clone();      // 复制原始数据，保证可反复演示
+    StringBuilder log = new StringBuilder();
+
+    for (int i = 0; i &lt; a.Length - 1; i++)
+    {
+        bool swapped = false;
+        for (int j = 0; j &lt; a.Length - 1 - i; j++)
+            if (a[j] &gt; a[j + 1]) { Swap(a, j, j + 1); swapped = true; }
+
+        Step(log, "第" + (i + 1) + "轮冒泡后", a);   // 记录这一轮的结果
+
+        if (!swapped)
+        {
+            log.AppendLine("本轮没有发生交换，说明已经有序，提前结束。");
+            break;                                   // 已有序，提前退出
+        }
+    }
+    return Finish("4. 冒泡排序-改进", a, log);        // 拼成三段式输出
+}</code></pre>
+      <p class="meta">
+        11 种排序共用 <code>Step</code> 与 <code>Finish</code> 两个辅助函数，
+        所以切换算法时输出格式完全一致，方便逐列对比。
+      </p>
+    </section>
+
+    <!-- ================= 五、其他课程作品 ================= -->
+    <section>
+      <h2>其他课程作品</h2>
+      <p>除代表作外，课程里还完成过下面这些练习，每项都保留了自己的运行结果或数据。</p>
+      <div class="card-grid grid2">
+        <div class="card">
+          <span class="card-kicker">模拟电子技术</span>
+          <h3>有源滤波器仿真与实测</h3>
+          <p>用 FilterPro 定阻容参数，在 Multisim 里看波特图取截止频率，再和实物测量值对照，记录偏差原因。</p>
+        </div>
+        <div class="card">
+          <span class="card-kicker">数据结构</span>
+          <h3>二叉树路径演示窗口</h3>
+          <p>C# WinForms 窗口输入一棵二叉树，用递归找出根到每个叶子结点的全部路径并逐条显示。</p>
+        </div>
+        <div class="card">
+          <span class="card-kicker">电子工艺 / 数字电路</span>
+          <h3>LED 跑马灯</h3>
+          <p>循环移位点亮一组 LED，通过调整延时参数改变流动速度，验证端口输出与延时设置的关系。</p>
+        </div>
+        <div class="card">
+          <span class="card-kicker">Python 程序设计</span>
+          <h3>文具购物与满减结算</h3>
+          <p>分支与循环练习：按购买清单算总价，满足门槛才减价，输出应付金额和小票明细。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 六、Python 课程实验栏目 ================= -->
+    <section>
+      <h2>Python 课程实验</h2>
+      <p>
+        除代表作外，这里放两组《Python 程序设计》课程实验的实际运行结果。
+        两个实验都用到了本课程的分支、函数与组合数据类型：
+      </p>
+
+      <h3>实验名称：组合数据类型——文本词频统计与词云</h3>
+      <p>
+        <strong>任务：</strong>读取一段文本，用 <code>jieba</code> 分词，用字典统计每个词出现的次数，
+        按次数排序后取前若干词，用 <code>wordcloud</code> 生成词云图，字号由词频决定。
+      </p>
+      <p>
+        <strong>同一段代码、两组不同输入：</strong>下图左边是政策类文本（长语料），
+        右边是体育类文本（短语料）。两图由同一程序在不同输入下生成。
+      </p>
+      <div class="figure-grid">
+        <figure>
+          <img src="assets/wordcloud-policy.png"
+               alt="政策类文本的词云图，服务、建设、发展、推进、政策等词字号最大">
+          <figcaption>图 2　输入政策类文本：服务、建设、发展、推进 等词频最高</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/wordcloud-sports.png"
+               alt="体育类文本的词云图，跑步与游泳等词占据主要位置，词语数量少且相互重叠">
+          <figcaption>图 3　输入体育类文本：词数少，字号差异大，词语出现重叠</figcaption>
+        </figure>
+      </div>
+      <p>
+        <strong>结果差异的解释：</strong>词云中每个词的字号由词频映射得到。
+        政策类文本篇幅长、词汇量大，高频词与低频词之间的频次差距被摊薄，字号过渡平缓，版面就显得均匀；
+        体育类文本篇幅短，只统计出少数几个词，最高频词与次高频词相差很多倍，
+        映射后字号差异被放大，几个大字就挤在一起发生了重叠。
+        这说明词云只是词频的可视化，语料规模会直接影响图形的可读性；
+        要让短文本也好看，需要限制显示词数或调整字号范围。
+      </p>
+      <p class="meta">
+        对应源码与运行说明放在提交包的 experiments 目录中，可按文件路径对照复核。
+      </p>
+    </section>
+
+    <section>
+      <div class="actions">
+        <a class="btn btn-primary" href="about.html">看我的学习经历</a>
+        <a class="btn btn-ghost" href="contact.html">联系方式</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <p>© 2026 周永倩 · 昆明理工大学电子信息工程专业</p>
+      <p>本站为《Python 程序设计》期末大作业作品，页面使用 HTML 与 CSS 手工编写。</p>
+    </div>
+  </footer>
+
+</body>
+</html>
